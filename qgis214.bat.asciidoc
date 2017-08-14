@@ -1,0 +1,21 @@
+@echo off
+set OSGEO4W_ROOT=c:\OSGeo4W64
+call "%OSGEO4W_ROOT%\bin\o4w_env.bat"
+
+
+
+set O4W_ROOT=%OSGEO4W_ROOT:\=/%
+set LIB_DIR=%O4W_ROOT%
+
+call "C:\Program Files\Microsoft Visual Studio 12.0\VC\vcvarsall.bat" amd64
+path %path%;C:\Program Files\Microsoft Visual Studio 12.0\VC\bin;C:\Program Files\CMake\bin;c:\cygwin64\bin
+
+
+@set GRASS_PREFIX=D:/OSGeo4W/apps/grass/grass-6.4.3
+@set INCLUDE=%INCLUDE%;%OSGEO4W_ROOT%\include
+@set LIB=%LIB%;%OSGEO4W_ROOT%\lib;%OSGEO4W_ROOT%\lib
+
+set LIB=%LIB%;%OSGEO4W_ROOT%\lib
+set INCLUDE=%INCLUDE%;%OSGEO4W_ROOT%\include
+
+@cmd
